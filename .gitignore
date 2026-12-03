@@ -18,3 +18,8 @@ dist/
 
 # Local Claude Code settings
 .claude/settings.local.json
+
+# local tooling (kept on this machine, not in the repository)
+.claude/
+CLAUDE.md
+.kyros/
